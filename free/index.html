@@ -115,13 +115,9 @@
   // ====== SETUP (one-time) ==================================================
   // Email collection posts to a Google Form owned by Rob; responses land in
   // that form's response list / linked Google Sheet.
-  // TODO: replace both PLACEHOLDER values once the form exists:
-  //   FORM_ENDPOINT: https://docs.google.com/forms/d/e/<FORM_ID>/formResponse
-  //   FORM_ENTRY:    the email question's field name, e.g. "entry.123456789"
-  // Until then the page still reveals the download but collects nothing —
-  // do not link this page from Linktree until these are filled in.
-  var FORM_ENDPOINT = "PLACEHOLDER_GOOGLE_FORM_ENDPOINT";
-  var FORM_ENTRY = "PLACEHOLDER_ENTRY_FIELD";
+  // Wired Dec 23, 2026 to "RT Smith — Free Download Signup".
+  var FORM_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLScgb8aoSpg0PoN__MpFRKqm_MP5nllX-LEumX16CQGTQxC2zQ/formResponse";
+  var FORM_ENTRY = "entry.2048870953";
   // Download file: That Porch MP3.mp3 sits next to this page in the
   // repo (free/That Porch MP3.mp3) — uploaded once via GitHub web UI,
   // since the connector push route is text-only.
@@ -136,12 +132,10 @@
       return;
     }
     error.textContent = "";
-    if (FORM_ENDPOINT.indexOf("PLACEHOLDER") !== 0) {
-      var body = new FormData();
-      body.append(FORM_ENTRY, email);
-      // Google Forms doesn't return CORS headers; no-cors fire-and-forget.
-      fetch(FORM_ENDPOINT, { method: "POST", mode: "no-cors", body: body }).catch(function () {});
-    }
+    var body = new FormData();
+    body.append(FORM_ENTRY, email);
+    // Google Forms doesn't return CORS headers; no-cors fire-and-forget.
+    fetch(FORM_ENDPOINT, { method: "POST", mode: "no-cors", body: body }).catch(function () {});
     document.getElementById("signup").style.display = "none";
     document.getElementById("download").style.display = "block";
     document.getElementById("download").scrollIntoView({ behavior: "smooth", block: "center" });
