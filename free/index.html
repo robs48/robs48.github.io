@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Download — "That Porch" by RT Smith</title>
+<meta name="description" content="Hear RT Smith's new single 'That Porch' before anyone else. Join the email list and get the free MP3 download — out December 25, 2026 on all streaming platforms.">
+<meta property="og:title" content="Free Download — That Porch by RT Smith">
+<meta property="og:description" content="Join the list, get the song free — before it hits streaming on Christmas Day.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://robs48.github.io/free/">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --ink:#2b1a12; --cream:#fdf6ec; --sand:#f6e3c8; --amber:#e8a04c;
+    --coral:#d96f4e; --deep:#173a3a; --teal:#1f5c57;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  a{color:var(--teal)}
+  .hero{
+    text-align:center;color:#fff;padding:4rem 1.25rem 3.25rem;
+    background:linear-gradient(180deg,#f2b25c 0%,#e07a4a 42%,#b84a5e 72%,#173a3a 100%);
+  }
+  .hero .label{letter-spacing:.35em;text-transform:uppercase;font-size:.8rem;opacity:.92}
+  .hero h1{font-size:clamp(2.2rem,8vw,3.8rem);letter-spacing:.03em;line-height:1.12;margin:.5rem auto .6rem;max-width:700px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+  .hero .tagline{font-style:italic;font-size:clamp(1.05rem,3.5vw,1.3rem);max-width:620px;margin:0 auto}
+  main{max-width:640px;margin:0 auto;padding:2.5rem 1.25rem 3rem}
+  .card{
+    background:linear-gradient(135deg,#fff8ee,#fbeed3);border:1px solid var(--sand);
+    border-left:6px solid var(--coral);border-radius:12px;padding:1.6rem 1.5rem;
+    box-shadow:0 4px 18px rgba(43,26,18,.08);text-align:center;
+  }
+  .card .kicker{letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;color:var(--coral);font-weight:bold}
+  .card h2{font-size:1.9rem;margin:.25rem 0 .4rem;color:var(--deep)}
+  .card p{font-size:1.05rem;margin-bottom:1.1rem}
+  form{display:flex;flex-direction:column;gap:.7rem;max-width:420px;margin:0 auto}
+  input[type=email]{
+    font-family:inherit;font-size:1.05rem;padding:.8rem 1.1rem;border-radius:999px;
+    border:2px solid var(--sand);background:#fff;color:var(--ink);text-align:center;width:100%;
+  }
+  input[type=email]:focus{outline:none;border-color:var(--amber)}
+  .btn{
+    display:inline-block;padding:.8rem 1.6rem;border-radius:999px;border:none;cursor:pointer;
+    background:var(--coral);color:#fff;text-decoration:none;font-weight:bold;font-size:1.1rem;font-family:inherit;
+  }
+  .btn:hover{background:#c25a3a}
+  .btn.teal{background:var(--teal)}
+  .btn.teal:hover{background:var(--deep)}
+  .privacy{font-size:.85rem;color:#8a6d4f;font-style:italic;margin-top:.9rem}
+  .error{color:#b03a2e;font-size:.95rem;min-height:1.2em}
+  #download{display:none}
+  #download h2{color:var(--teal)}
+  .secondary{text-align:center;margin-top:2.25rem}
+  .secondary p{font-size:1rem;margin-bottom:.8rem}
+  .links{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+  .links a{
+    padding:.55rem 1.1rem;border:2px solid var(--teal);border-radius:999px;
+    text-decoration:none;font-weight:bold;color:var(--teal);background:#fff;
+  }
+  .links a:hover{background:var(--teal);color:#fff}
+  footer{background:var(--deep);color:#e9dcc4;text-align:center;padding:2rem 1.25rem;font-size:.95rem}
+  footer a{color:var(--amber)}
+  .hashtags{margin-top:.6rem;font-size:.85rem;opacity:.85}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="label">Digital Outlaw Records</div>
+  <h1>Hear &ldquo;That Porch&rdquo; before anyone else</h1>
+  <div class="tagline">RT Smith&rsquo;s new single lands on streaming Christmas Day — list members get the free MP3 right now.</div>
+</header>
+
+<main>
+
+  <div class="card" id="signup">
+    <div class="kicker">Free Download</div>
+    <h2>That Porch</h2>
+    <p>A front-porch love song for slow evenings and the people who make a house a home. Drop your email and the MP3 is yours — free.</p>
+    <form id="giveaway-form" novalidate>
+      <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      <button type="submit" class="btn">Send me the free MP3</button>
+      <div class="error" id="error" role="alert"></div>
+    </form>
+    <p class="privacy">One email list, new music and shows only. No spam, unsubscribe anytime.</p>
+  </div>
+
+  <div class="card" id="download">
+    <div class="kicker">You&rsquo;re in</div>
+    <h2>Here&rsquo;s your song 🌴</h2>
+    <p>Thanks for joining the list. Tap below to download &ldquo;That Porch&rdquo; — then come sit a spell.</p>
+    <a class="btn teal" id="download-btn" href="https://robs48.github.io/free/rt-smith-that-porch.mp3" download>Download That Porch (MP3)</a>
+    <p class="privacy">Out everywhere December 25, 2026 — pre-save it below so it lands in your library on Christmas morning.</p>
+  </div>
+
+  <div class="secondary">
+    <p>Want it in your streaming library on release day?</p>
+    <div class="links">
+      <a href="https://share.amuse.io/track/rt-smith-that-porch">Pre-save That Porch</a>
+      <a href="https://open.spotify.com/artist/1QL6pCU2afpDHeS7NXrVRs">Follow on Spotify</a>
+      <a href="https://robs48.github.io/">RT Smith Press Kit</a>
+      <a href="https://linktr.ee/RT_Smith">All Links</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div>RT Smith · Digital Outlaw Records · Island country with a reggae heartbeat</div>
+  <div class="hashtags">#CountryReggae #IslandCountry #TropicalCountry #ReggaeCountry #BeachVibes #IslandVibes #GoodVibes #RTSmith #DigitalOutlawRecords</div>
+</footer>
+
+<script>
+  // ====== SETUP (one-time) ==================================================
+  // Email collection posts to a Google Form owned by Rob; responses land in
+  // that form's response list / linked Google Sheet.
+  // TODO: replace both PLACEHOLDER values once the form exists:
+  //   FORM_ENDPOINT: https://docs.google.com/forms/d/e/<FORM_ID>/formResponse
+  //   FORM_ENTRY:    the email question's field name, e.g. "entry.123456789"
+  // Until then the page still reveals the download but collects nothing —
+  // do not link this page from Linktree until these are filled in.
+  var FORM_ENDPOINT = "PLACEHOLDER_GOOGLE_FORM_ENDPOINT";
+  var FORM_ENTRY = "PLACEHOLDER_ENTRY_FIELD";
+  // Download file: rt-smith-that-porch.mp3 must sit next to this page in the
+  // repo (free/rt-smith-that-porch.mp3) — uploaded once via GitHub web UI,
+  // since the connector push route is text-only.
+  // ==========================================================================
+
+  document.getElementById("giveaway-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = document.getElementById("email").value.trim();
+    var error = document.getElementById("error");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      error.textContent = "Please enter a valid email address.";
+      return;
+    }
+    error.textContent = "";
+    if (FORM_ENDPOINT.indexOf("PLACEHOLDER") !== 0) {
+      var body = new FormData();
+      body.append(FORM_ENTRY, email);
+      // Google Forms doesn't return CORS headers; no-cors fire-and-forget.
+      fetch(FORM_ENDPOINT, { method: "POST", mode: "no-cors", body: body }).catch(function () {});
+    }
+    document.getElementById("signup").style.display = "none";
+    document.getElementById("download").style.display = "block";
+    document.getElementById("download").scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+</script>
+
+</body>
+</html>
